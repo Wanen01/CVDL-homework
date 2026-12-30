@@ -1,0 +1,150 @@
+===== 0 =====
+REF: The dogs are in the snow in front of a fence . | The dogs play on the snow . | Two brown dogs playfully fight in the snow . | Two brown dogs wrestle in the snow . | Two dogs playing in the snow .
+RNN: a dog is running through a field .
+LSTM: a black and white dog is running through a field .
+
+===== 1 =====
+REF: a brown and white dog swimming towards some in the pool | A dog in a swimming pool swims toward sombody we cannot see . | A dog swims in a pool near a person . | Small dog is paddling through the water in a pool . | The small brown and white dog is in the pool .
+RNN: a dog is jumping over a hurdle .
+LSTM: a black and white dog is running through a field .
+
+===== 2 =====
+REF: A man and a woman in festive costumes dancing . | A man and a woman with feathers on her head dance . | A man and a woman wearing decorative costumes and dancing in a crowd of onlookers . | one performer wearing a feathered headdress dancing with another performer in the streets | Two people are dancing with drums on the right and a crowd behind them .
+RNN: a young boy wearing a blue shirt is standing on a bench .
+LSTM: a man in a blue shirt and black pants is standing in a chair .
+
+===== 3 =====
+REF: A couple of people sit outdoors at a table with an umbrella and talk . | Three people are sitting at an outside picnic bench with an umbrella . | Three people sit at an outdoor cafe . | Three people sit at an outdoor table in front of a building painted like the Union Jack . | Three people sit at a picnic table outside of a building painted like a union jack .
+RNN: a group of people are gathered on a bench .
+LSTM: a man in a red shirt is standing in front of a building .
+
+===== 4 =====
+REF: A man is wearing a Sooners red football shirt and helmet . | A Oklahoma Sooners football player wearing his jersey number 28 . | A Sooners football player weas the number 28 and black armbands . | Guy in red and white football uniform | The American footballer is wearing a red and white strip .
+RNN: a group of people are standing in a field of a group of people .
+LSTM: a man is standing in a chair with a woman in a red shirt .
+
+===== 5 =====
+REF: A brown dog running | A brown dog running over grass . | A brown dog with its front paws off the ground on a grassy surface near red and purple flowers . | A dog runs across a grassy lawn near some flowers . | A yellow dog is playing in a grassy area near flowers .
+RNN: a dog is running through a field .
+LSTM: a black and white dog is running through a field .
+
+===== 6 =====
+REF: A girl with dark brown hair and eyes in a blue scarf is standing next to a girl in a fur edged coat . | an Asian boy and an Asian girl are smiling in a crowd of people . | The girls were in the crowd . | Two dark haired girls are in a crowd . | Two girls are looking past each other in different directions while standing in a crowd .
+RNN: a group of people are gathered on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 7 =====
+REF: A dog with its mouth opened . | Brown and white dog yawning . | Close-up of dog in profile with mouth open . | Dog yawns | The dog 's mouth is open like he is yawning .
+RNN: a dog is running through a field .
+LSTM: a black and white dog is running through a field .
+
+===== 8 =====
+REF: A black dog emerges from the water onto the sand , holding a white object in its mouth . | A black dog emerges from the water with a white ball in its mouth . | A black dog on a beach carrying a ball in its mouth . | a black dog walking out of the water with a white ball in his mouth . | The black dog jumps out of the water with something in its mouth .
+RNN: a black dog is running on a grassy field .
+LSTM: a black and white dog is running through a field .
+
+===== 9 =====
+REF: A player from the white and green highschool team dribbles down court defended by a player from the other team . | Four basketball players in action . | Four men playing basketball , two from each team . | Two boys in green and white uniforms play basketball with two boys in blue and white uniforms . | Young men playing basketball in a competition .
+RNN: a group of young men are playing basketball .
+LSTM: a man in a red shirt is standing in front of a building .
+
+===== 10 =====
+REF: A group of tourists stand around as a lady puts her hand near the mouth of a statue . | A woman is making a statue pretend to kiss her hand beside four boys at a bench . | A woman posing with a statue alongside a group of boys | A woman with a backpack leans again a statue while a group of boys sit on a bench talking . | Woman gets her hand kissed by living statue street artist .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 11 =====
+REF: A man in yellow grimaces . | a man wearing a yellow shirt with a dramatic look on his face | The man in the yellow t-shirt is pulling a large grin on his face . | There is a man , wearing a yellow shirt , and grimacing . | This man is smiling very big at the camera .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 12 =====
+REF: A dog lays on a mattress on the porch . | A dog rolls on a mattress placed on a porch and scratches his back . | A spotted dog rolling over on a pad placed on a porch . | A white dog rolling on its back on a porch . | The spotted dog rolls on its back .
+RNN: a white dog is running through a field .
+LSTM: a black and white dog is running through a field .
+
+===== 13 =====
+REF: A man is standing on a sidewalk in the background with a blurry image of another man in the foreground . | A man stands at a busy bus stop . | a man stands next to a bus . | People in the city . | People walking down the street and past an open bus .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 14 =====
+REF: A girl wearing a brown cap , red sneakers , and a dark green coat sits on a rock bench . | A hiker in a jacket and knit cap sits with a backpack on atop a stone with a cloudy sky in the background . | A woman in a knit cap and green coat its on a stone block , looking out . | A woman with her backpack sits on a large rock and looks down over the mountains . | The lady is sitting on a rock .
+RNN: a man in a black shirt is standing on a rock .
+LSTM: a man in a red shirt is standing in front of a building .
+
+===== 15 =====
+REF: A man helps another man tie a red ribbon onto his arm . | A man helps tie a red ribbon around another man 's right arm during a street parade . | A man is tying a red arm band around another mans arm in the street . | One man helps another attach a red ribbon to his forearm in the midst of a large group of people . | Two men stand together ; one is putting something red on his arm .
+RNN: a group of people are gathered on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 16 =====
+REF: A dog with a Frisbee in front of a brown dog . | A large black dog is catching a Frisbee while a large brown dog follows shortly after . | Two dark colored dogs romp in the grass with a blue Frisbee . | Two dogs are catching blue Frisbees in grass . | Two dogs are playing ; one is catching a Frisbee .
+RNN: a black dog is running on a grassy field .
+LSTM: a black and white dog is running through a field .
+
+===== 17 =====
+REF: A boy holds a picture over his head . | A boy in a long sleeve shirt is holding a box above his head . | A boy is inside holding something on top of his head . | A little boy holds a decorated cardboard box on his head . | a young boy with a samll cardboard box atop his head .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 18 =====
+REF: A big dog chases a little dog on the grass . | A black dog is chasing a smaller brown dog over grass . | The large brown dog is chasing after the little brown dog . | Two brown dogs run through the grass together . | two dogs play in the grass .
+RNN: two dogs are playing in the water .
+LSTM: a black and white dog is running through a field .
+
+===== 19 =====
+REF: A man is sitting on the floor outside a door and his head on his chin . | A man sits against a yellow wall wearing all black . | A man wearing a dark blue hat sits on the ground and leans against a building . | Man with black hat , coat , and pants sitting next to the door of a building . | The man in the black hat is sitting on the floor beside the green door .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man in a blue shirt and black pants is standing in a chair .
+
+===== 20 =====
+REF: A hiker ascends a snowy hill . | A man reaches the top of a tall sand dune . | A person is hiking to the top of a hill . | A person walks up a white sandy hill against the blue sky . | The person is wearing shorts and climbing a gray sand hill under a blue sky .
+RNN: a man in a black wetsuit is riding a wave .
+LSTM: a man is standing in a chair with a red and white dog .
+
+===== 21 =====
+REF: Three boys in a building under construction . | Three boys play in an unfinished building . | Three boys playing in an unfinished space . | Three little boys are playing on the floor of an unfinished house . | Two young boys sit and one young boy stands on an unfinished wooden floor .
+RNN: a man and a woman are sitting on a bench .
+LSTM: a man in a black shirt and a black jacket is standing in front of a building .
+
+===== 22 =====
+REF: A crowd of people wearing jackets and holding signs . | A group of protesters picket in the road . | A large " green " peaceful protest is taken to the streets . | A protest march is passing by a white stone building . | Group of people walking with posters .
+RNN: a group of people are gathered on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 23 =====
+REF: A man wearing a red helmet jumps up while riding a skateboard . | A young man wearing a red jacket performs a jump on a red skateboard . | The helmeted boy is doing a stunt on a skateboard . | The young man is skateboarding at a skate park . | Young man is performing a trick on a skateboard in a park .
+RNN: a man in a red shirt is jumping over a hurdle .
+LSTM: a man is standing in a chair with a woman in a red shirt .
+
+===== 24 =====
+REF: A black Mitsubishi is driving through a muddy puddle and spraying water . | A blue car splashes mud on a dirt road while driving through a puddle . | A blueish green car on a dirt road splashing water on the left . | A dark blue car going through a muddy road and sprinkling some to the side . | There is a blue car on a road in the roads splashing through a puddle .
+RNN: a man in a black shirt is jumping over a hurdle .
+LSTM: a man is standing in a field of a large rock .
+
+===== 25 =====
+REF: A busy city street with many people walking along it . | A couple walk to the side of a crowded walkway . | Chinese market street in the winter time . | People walk down a paved street that has red lanterns hung from the buildings . | People walking down street lined with Chinese lanterns .
+RNN: a group of people are gathered in a city street .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 26 =====
+REF: A little girl is sitting on the counter dangling one foot in the sink whilst holding a dish jet washer . | A little girl plays with a faucet . | A little girl wearing sunglasses puts her feet into the kitchen sink . | A young , barefoot girl in red sunglasses plays in a sink . | A young girl wearing red sunglasses sits near a sink and holds the faucet .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+
+===== 27 =====
+REF: A dog waits as his owner rummages through a collection of stuff . | A man holding the leash of a pug bends down to look in a bin at an outdoor rummage sale . | A man with a pug dog bends over to pick something off the sidewalk . | A man with a pug on a leash bending down to examine merchandise . | A person holding a small dog on a leash is bending over and looking through items .
+RNN: a group of people are standing in a field of a group of people .
+LSTM: a man in a black shirt and black pants is standing in a field .
+
+===== 28 =====
+REF: A man climbing a mountain . | A man climbs a mountain . | A man is climbing the side of a mountain . | A shirtless man climbs up a steep mountain . | A young white man is climbing a mountain with a rope as a guide .
+RNN: a man in a black shirt is riding a bike in the snow .
+LSTM: a man in a red shirt is standing in front of a building .
+
+===== 29 =====
+REF: a woman in a black overcoat and red hair with man in white walking behind her | A woman wearing a black coat and sunglasses is standing in front of a man walking away with a backpack . | A woman wears sunglasses and a black coat as she walks . | There is a woman in a black jacket and sunglasses and a man in a white shirt with his back turned . | The woman in the dark coat is facing the camera , while the man in the blue shirt faces away .
+RNN: a man in a black shirt is standing on a bench .
+LSTM: a man wearing a black shirt and a black jacket is standing in front of a building .
+

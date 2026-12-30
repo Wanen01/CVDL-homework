@@ -1,0 +1,14 @@
+BN bs=  8 val_acc=0.0735
+BN bs= 32 val_acc=0.2150
+BN bs=128 val_acc=0.2275
+LN bs=  8 val_acc=0.0010
+LN bs= 32 val_acc=0.0010
+LN bs=128 val_acc=0.0255
+
+Summary:
+('bn', 8) 0.0735
+('bn', 32) 0.215
+('bn', 128) 0.2275
+('ln', 8) 0.001
+('ln', 32) 0.001
+('ln', 128) 0.0255
